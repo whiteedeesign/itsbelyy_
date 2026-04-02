@@ -142,7 +142,7 @@ function ProgramAccordionItem({ week, title, subtitle, lessons, result, isOpen, 
  * Features a marquee at the top and centered hero content with fade-in animations.
  */
 export default function App() {
-  const marqueeText = "1,5 млн с первого продукта за 2 недели • Без команды • Без показа лица • С помощью ИИ • ";
+  const marqueeText = "1,5 млн с первого продукта • за 2 недели • Без команды • Без показа лица • С помощью ИИ • ";
   const [openWeek, setOpenWeek] = useState(0);
   
   // Animation variants for staggered fade-in
@@ -201,10 +201,10 @@ export default function App() {
           {/* Subheadline */}
           <motion.p 
             variants={itemVariants}
-            className="text-[18px] md:text-[20px] text-[#86868B] max-w-2xl mx-auto leading-relaxed mb-10 font-normal"
+            className="text-[16px] md:text-[20px] text-[#86868B] max-w-2xl mx-auto leading-relaxed mb-10 font-normal"
           >
             Пошаговая система для тех, кто хочет превратить свои знания в деньги. 
-            Без команды. Без показа лица. С помощью нейросетей.
+            Без команды и без бюджета - с помощью нейросетей.
           </motion.p>
 
           {/* CTA Button */}
@@ -250,12 +250,12 @@ export default function App() {
               </h3>
               <ul className="space-y-5 flex-1">
                 {[
-                  "Хочешь зарабатывать на своих знаниях, но не знаешь с чего начать",
-                  "Кажется, что нужен диплом, опыт, большая аудитория",
-                  "Думаешь \"у меня нет ничего особенного\"",
-                  "Идей много — системы ноль",
-                  "Боишься показывать лицо",
-                  "Откладываешь запуск уже несколько месяцев"
+                  "Хочешь зарабатывать онлайн, но не знаешь с чего начать",
+                  "Не можешь собрать упаковать свои знания в продукт",
+                  "Кажется, что нужно больше опыта, больше аудитории",
+                  "Думаешь \"у меня нет уникального опыта\"",
+                  "Нет идей, как продавать свои знания",
+                  "Боишься вести блог"
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-4 text-[#1D1D1F] text-[17px] md:text-[18px] leading-snug">
                     <div className="mt-1.5 w-2 h-2 rounded-full bg-[#FF3B30] shrink-0" />
@@ -281,7 +281,7 @@ export default function App() {
                   "Понимаешь свою экспертность и знаешь, что продавать",
                   "Готовый продукт, который приносит деньги",
                   "Воронка, которая работает за тебя 24/7",
-                  "Первые продажи без вложений в рекламу",
+                  "Активные продажи без вложений в рекламу",
                   "Чёткий план действий на каждый день"
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-4 text-[#1D1D1F] text-[17px] md:text-[18px] leading-snug">
@@ -316,7 +316,7 @@ export default function App() {
                 "Хочешь зарабатывать на своих знаниях, но не знаешь как начать",
                 "Есть опыт в чём-то, но кажется, что это \"не то\" и \"никому не нужно\"",
                 "Устал работать на дядю и хочешь свой доход без привязки к месту",
-                "Пробовал разобраться сам — утонул в информации",
+                "Пробовал разобраться сам, но не получил результат",
                 "Не хочешь показывать лицо в блоге",
                 "Нет денег на команду и рекламу",
                 "Хочешь понятную систему вместо хаоса"
@@ -373,10 +373,10 @@ export default function App() {
             className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-[32px] md:text-[48px] font-bold text-[#1D1D1F] leading-tight mb-4">
-              4 недели — от нуля до первых продаж
+              4 недели — от нуля до результата
             </h2>
             <p className="text-[18px] md:text-[20px] text-[#86868B] max-w-2xl mx-auto">
-              Пошаговая система. Делаешь с ИИ. В своём темпе.
+              Пошаговая система - в которой за тебя работает ИИ
             </p>
           </motion.div>
 
@@ -419,7 +419,7 @@ export default function App() {
             {[
               { icon: "💬", text: "Закрытый Telegram-чат" },
               { icon: "📝", text: "Текстовые уроки" },
-              { icon: "✅", text: "Домашки с обратной связью" },
+              { icon: "✅", text: "Поддержка по вопросам" },
               { icon: "♾️", text: "Доступ навсегда" }
             ].map((feature, idx) => (
               <div key={idx} className="flex items-center gap-3">
